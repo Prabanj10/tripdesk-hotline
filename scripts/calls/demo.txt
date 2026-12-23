@@ -1,0 +1,7 @@
+# The demo video call: Priya, 2 AM, flight cancelled at the gate. Run with DEMO_CALLER_PHONE unset
+# and --from +910000000101 (Priya's demo number), or set DEMO_CALLER_PHONE to your own phone.
+Yes, this is Priya. Our flight to Dubai was just cancelled at the gate.
+All six of us. We're at Bengaluru airport, terminal two.
+What about our hotel tonight? Will we lose the rooms?
+OK, let's do that. Please get the team working on rebooking us.
+No, that's all. Thank you.

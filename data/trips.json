@@ -1,0 +1,51 @@
+{
+  "_note": "Demo data. Bookings use the TripDesk booking format (Name: value lines), the same as the Jira issues in the TripDesk Forge app. Every person, phone number and booking reference here is fictional. Times are local to the trip.",
+  "trips": [
+    {
+      "key": "TRIP-1",
+      "summary": "Team offsite: Dubai & Abu Dhabi (8-13 Jan 2027)",
+      "lines": [
+        "Group: 6 travellers from the Bengaluru office",
+        "Trip lead: Priya Sharma (product)",
+        "Budget: 4,20,000 INR"
+      ],
+      "travellers": [
+        { "name": "Priya Sharma", "role": "trip lead", "phone": "+910000000101" },
+        { "name": "Arjun Rao", "phone": "+910000000102" },
+        { "name": "Meera Iyer", "phone": "+910000000103" },
+        { "name": "Kabir Khan", "phone": "+910000000104" },
+        { "name": "Sana Qureshi", "phone": "+910000000105" },
+        { "name": "Dev Patel", "phone": "+910000000106" }
+      ],
+      "bookings": [
+        { "key": "TRIP-2", "summary": "Flight BLR → DXB", "lines": ["Type: Flight", "From: Bengaluru (BLR)", "To: Dubai (DXB)", "Start: 2027-01-08 04:10", "End: 2027-01-08 06:40", "Location: Dubai", "Ref: EK 567", "Cost: 1,08,000 INR", "Payment: Paid", "Travellers: 6", "Contact: airline transfer desk at the gate, or the airline app"] },
+        { "key": "TRIP-3", "summary": "Hotel: Marina Bay Suites, Dubai", "lines": ["Type: Hotel", "Start: 2027-01-08 14:00", "End: 2027-01-10 11:00", "Location: Dubai Marina", "Ref: MBS-88213", "Cost: 96,000 INR", "Payment: Paid", "Notes: 3 twin rooms", "Phone: +971 4 555 0142", "Contact: reservations desk"] },
+        { "key": "TRIP-4", "summary": "Desert safari with BBQ dinner", "lines": ["Type: Activity", "Start: 2027-01-09 15:00", "End: 2027-01-09 21:00", "Location: Dubai desert", "Cost: 27,000 INR", "Payment: Pending, due 2027-01-02"] },
+        { "key": "TRIP-5", "summary": "Dhow dinner cruise", "lines": ["Type: Activity", "Start: 2027-01-09 19:30", "End: 2027-01-09 22:00", "Location: Dubai Creek", "Cost: 18,000 INR", "Payment: Paid"] },
+        { "key": "TRIP-6", "summary": "Transfer Dubai → Abu Dhabi", "lines": ["Type: Transfer", "From: Dubai Marina", "To: Abu Dhabi", "Start: 2027-01-10 12:00", "End: 2027-01-10 13:30", "Location: Abu Dhabi", "Cost: 9,000 INR", "Payment: Paid"] },
+        { "key": "TRIP-7", "summary": "Hotel: Corniche Palms, Abu Dhabi", "lines": ["Type: Hotel", "Start: 2027-01-11 14:00", "End: 2027-01-12 11:00", "Location: Abu Dhabi Corniche", "Ref: CP-5521", "Cost: 54,000 INR", "Payment: Paid", "Phone: +971 2 555 0177", "Contact: reservations desk"] },
+        { "key": "TRIP-8", "summary": "Louvre Abu Dhabi visit", "lines": ["Type: Activity", "Start: 2027-01-11 10:00", "End: 2027-01-11 13:00", "Location: Saadiyat Island", "Cost: 12,000 INR", "Payment: Paid"] },
+        { "key": "TRIP-9", "summary": "Transfer hotel → AUH airport", "lines": ["Type: Transfer", "From: Corniche Palms", "To: Abu Dhabi airport (AUH)", "Start: 2027-01-12 20:45", "End: 2027-01-12 21:30", "Location: Abu Dhabi", "Cost: 3,000 INR", "Payment: Paid"] },
+        { "key": "TRIP-10", "summary": "Flight AUH → BLR", "lines": ["Type: Flight", "From: Abu Dhabi (AUH)", "To: Bengaluru (BLR)", "Start: 2027-01-12 21:50", "End: 2027-01-13 03:05", "Location: Bengaluru", "Ref: EY 218", "Cost: 1,02,000 INR", "Payment: Paid", "Travellers: 6"] }
+      ]
+    },
+    {
+      "key": "TRIP-20",
+      "summary": "Client visit: Singapore (7-10 Jan 2027)",
+      "lines": [
+        "Group: 1 traveller from the Mumbai office",
+        "Trip lead: Rahul Menon (sales)"
+      ],
+      "travellers": [
+        { "name": "Rahul Menon", "role": "trip lead", "phone": "+910000000201" }
+      ],
+      "bookings": [
+        { "key": "TRIP-21", "summary": "Flight BOM → SIN", "lines": ["Type: Flight", "From: Mumbai (BOM)", "To: Singapore (SIN)", "Start: 2027-01-07 23:35", "End: 2027-01-08 07:40", "Location: Singapore", "Ref: SQ 423", "Payment: Paid", "Travellers: 1"] },
+        { "key": "TRIP-22", "summary": "Transfer SIN airport → hotel", "lines": ["Type: Transfer", "From: Singapore Changi (SIN)", "To: Harbourfront Lodge", "Start: 2027-01-08 08:30", "End: 2027-01-08 09:15", "Location: Singapore", "Ref: CAB-7710", "Payment: Paid", "Phone: +65 6555 0190"] },
+        { "key": "TRIP-23", "summary": "Hotel: Harbourfront Lodge, Singapore", "lines": ["Type: Hotel", "Start: 2027-01-08 14:00", "End: 2027-01-10 11:00", "Location: Singapore Harbourfront", "Ref: HFL-3390", "Payment: Paid", "Phone: +65 6555 0123", "Contact: reservations desk"] },
+        { "key": "TRIP-24", "summary": "Client workshop", "lines": ["Type: Activity", "Start: 2027-01-08 15:00", "End: 2027-01-08 17:30", "Location: Singapore CBD", "Payment: n/a"] },
+        { "key": "TRIP-25", "summary": "Flight SIN → BOM", "lines": ["Type: Flight", "From: Singapore (SIN)", "To: Mumbai (BOM)", "Start: 2027-01-10 18:55", "End: 2027-01-10 21:55", "Location: Mumbai", "Ref: SQ 424", "Payment: Paid", "Travellers: 1"] }
+      ]
+    }
+  ]
+}

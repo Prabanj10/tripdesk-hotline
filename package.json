@@ -1,0 +1,29 @@
+{
+  "name": "tripdesk-hotline",
+  "version": "1.0.0",
+  "description": "TripDesk Hotline: a 24/7 voice agent for stranded travellers, built on Twilio Conversation Relay and Claude. Finds the booking, explains the options and opens a Jira Service Management request for the human agent.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test \"test/*.test.js\"",
+    "simulate": "node scripts/simulate.js",
+    "check-jira": "node scripts/check-jira.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fastify/formbody": "^9.0.2",
+    "@fastify/websocket": "^11.3.8",
+    "dotenv": "^18.0.10",
+    "fastify": "^5.12.10",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "twilio": "^6.4.1"
+  }
+}

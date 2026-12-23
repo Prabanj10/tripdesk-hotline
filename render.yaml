@@ -1,0 +1,39 @@
+# Render Blueprint for the hotline (one web service). Secrets are set in the Render dashboard
+# (sync: false), never in this file. Render sets RENDER_EXTERNAL_URL, which the server uses as
+# its public URL. The free plan sleeps when idle, so a call can wait ~30 s for it to wake;
+# use a paid instance while judges may call (until 16 Feb 2027).
+services:
+  - type: web
+    name: tripdesk-hotline
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: ANTHROPIC_MODEL
+        value: claude-haiku-5-5
+      - key: DEMO_NOW
+        value: "2027-01-08 02:00"
+      - key: MAX_CONCURRENT_CALLS
+        value: "3"
+      - key: MAX_CALL_MINUTES
+        value: "8"
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: JIRA_SITE
+        sync: false
+      - key: JIRA_EMAIL
+        sync: false
+      - key: JIRA_API_TOKEN
+        sync: false
+      - key: JSM_PROJECT_KEY
+        sync: false
+      - key: LIVE_VIEW_TOKEN
+        sync: false
+      - key: DISPLAY_PHONE
+        sync: false

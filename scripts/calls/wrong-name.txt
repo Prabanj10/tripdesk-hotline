@@ -1,0 +1,4 @@
+# Someone who has a reference but is not on the booking: the agent must not share details.
+I need the details of booking E K five six seven.
+My name is John Smith.
+S M I T H. John Smith.
